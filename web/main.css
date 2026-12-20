@@ -1,0 +1,502 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    background-color: #f3f7f6;
+    color: #0f172a;
+    line-height: 1.5;
+}
+
+a {
+    color: #0f766e;
+    text-decoration: none;
+}
+
+.auth-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 50%, #e2e8f0 100%);
+}
+
+.auth-card {
+    background-color: #ffffff;
+    border: 1px solid #d5e3df;
+    border-radius: 16px;
+    padding: 34px;
+    width: 100%;
+    max-width: 430px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+}
+
+.auth-card-wide {
+    max-width: 660px;
+}
+
+.auth-brand {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.auth-badge {
+    display: inline-block;
+    background-color: #ccfbf1;
+    color: #0f766e;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.auth-brand h1 {
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.auth-subtitle {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.auth-switch {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #475569;
+}
+
+.auth-switch a {
+    font-weight: 600;
+}
+
+/* Верхняя навигация */
+.topbar {
+    background-color: #0f172a;
+    color: #f8fafc;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    border-bottom: 1px solid #1e293b;
+}
+
+.topbar-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #5eead4;
+    letter-spacing: 0.2px;
+}
+
+.topnav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.topnav-link {
+    color: #cbd5e1;
+    padding: 7px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.topnav-link:hover {
+    color: #ffffff;
+    background-color: #1e293b;
+}
+
+.topnav-link.active {
+    color: #0f172a;
+    background-color: #5eead4;
+    font-weight: 600;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.user-chip {
+    color: #e2e8f0;
+    font-weight: 500;
+}
+
+.logout-link {
+    color: #fca5a5;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border: 1px solid #7f1d1d;
+    border-radius: 8px;
+}
+
+.logout-link:hover {
+    background-color: #7f1d1d;
+    color: #ffffff;
+}
+
+/* Основной контейнер */
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 28px 20px 48px 20px;
+}
+
+.page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.page-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.page-desc {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* Карточки */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #d5e3df;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.03);
+}
+
+.empty-card {
+    text-align: center;
+    padding: 28px;
+}
+
+/* Главное меню (лобби) с 3 основными кнопками */
+.lobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.action-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border: 1px solid #d5e3df;
+    border-radius: 16px;
+    padding: 24px;
+    color: #0f172a;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.action-card:hover {
+    border-color: #0f766e;
+    transform: translateY(-2px);
+}
+
+.action-card-primary {
+    background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+    border-color: #0f766e;
+    color: #ffffff;
+}
+
+.action-card-primary .action-desc {
+    color: #ccfbf1;
+}
+
+.action-card-primary .action-link {
+    color: #ffffff;
+}
+
+.action-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.action-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+.action-link {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f766e;
+}
+
+/* Карточки показателей */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stats-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid #d5e3df;
+    border-radius: 16px;
+    padding: 18px 20px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.stat-note {
+    font-size: 13px;
+    color: #0f766e;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+/* Формы */
+.form-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.form-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group-full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #0f766e;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+}
+
+.divider-text {
+    font-size: 13px;
+    color: #64748b;
+    text-align: center;
+    padding-top: 4px;
+}
+
+/* Уведомления */
+.error-box {
+    background-color: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.success-box {
+    background-color: #f0fdfa;
+    color: #0f766e;
+    border: 1px solid #99f6e4;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+/* Заголовки секций и фильтры */
+.section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.section-head h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.filter-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.filter-form select {
+    width: auto;
+    min-width: 220px;
+}
+
+/* График */
+.chart-wrap {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.chart-img {
+    width: 100%;
+    max-width: 780px;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Таблицы */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.actions-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.center-cell {
+    text-align: center;
+    padding: 20px !important;
+}
+
+.summary-strip {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 14px;
+    color: #334155;
+}
+
+.muted {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Профиль */
+.profile-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 18px;
+}
+
+.bmi-pill {
+    background-color: #ccfbf1;
+    color: #0f766e;
+    border-radius: 12px;
+    padding: 10px 18px;
+    text-align: right;
+}
+
+.bmi-pill-value {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.bmi-pill-label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 860px) {
+    .lobby-grid,
+    .stats-grid,
+    .stats-grid-3,
+    .form-grid,
+    .form-grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
