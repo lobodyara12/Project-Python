@@ -14,7 +14,7 @@ def _fig_to_png(fig):
     return image.getvalue()
 
 
-def draw_progress_chart(points, exercise_name):  # график роста весов по датам
+def draw_progress_chart(points, exercise_name):
     fig, ax = plt.subplots(figsize=(7.2, 3.8))
     if not points:
         ax.text(
